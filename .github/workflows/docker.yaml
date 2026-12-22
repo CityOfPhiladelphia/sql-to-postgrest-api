@@ -6,6 +6,9 @@ on:
     tags:
       - "v*"
 
+# No GITHUB_TOKEN access unless a job asks for it
+permissions: {}
+
 jobs:
   # On PRs, builds and pushes a dev image tagged pr-<PR number>-<commit>
   # (deleted after 14 days) and comments with its name.
