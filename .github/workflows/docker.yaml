@@ -32,4 +32,6 @@ jobs:
     uses: CityOfPhiladelphia/citygeo-shared-workflows/.github/workflows/trigger_renovate.yaml@main
     with:
       target_repo: "CityOfPhiladelphia/citygeo-variety-apps"
-    secrets: inherit
+    secrets:
+      CITYGEO_BOT_GH_APP_ID: ${{ secrets.CITYGEO_BOT_GH_APP_ID }}
+      CITYGEO_BOT_GH_APP_PRIVATE_KEY: ${{ secrets.CITYGEO_BOT_GH_APP_PRIVATE_KEY }}
