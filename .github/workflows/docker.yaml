@@ -13,7 +13,7 @@ jobs:
   # citygeo-apps/sql-to-postgrest-api:0.1.8 to ECR. The tag must be on a commit
   # in main. The ECR repo is created on the first push.
   image:
-    uses: CityOfPhiladelphia/citygeo-shared-workflows/.github/workflows/docker_app.yaml@feat/docker-app-workflow # TODO: back to @main before merging
+    uses: CityOfPhiladelphia/citygeo-shared-workflows/.github/workflows/docker_app.yaml@main
     permissions:
       contents: read
       id-token: write # GitHub OIDC -> AWS
